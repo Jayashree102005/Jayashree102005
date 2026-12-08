@@ -33,7 +33,7 @@ and I'm growing into a **MERN / Full Stack Developer**.
 <table>
   <tr>
     <td align="center" width="33%">🌱<br/><b>Learning</b><br/>MERN Stack</td>
-    <td align="center" width="33%">🔨<br/><b>Recently built</b><br/>ZenHR (HR + CRM)</td>
+    <td align="center" width="33%">🔨<br/><b>Recently built</b><br/>ZOVEN (E-Commerce)</td>
     <td align="center" width="33%">🤝<br/><b>Open to</b><br/>Opportunities and collabs</td>
   </tr>
 </table>
@@ -57,47 +57,40 @@ and I'm growing into a **MERN / Full Stack Developer**.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2e1065,50:6d28d9,100:a78bfa&height=3&section=header" width="100%" alt="divider"/>
 
-<h2 align="center">🚀 Featured Project: ZenHR</h2>
-
-<!-- ZenHR DEMO VIDEO: while editing, drag your screen recording (.mp4, under 10 MB) onto an empty line right here. GitHub turns it into a playable video. Then delete this comment. -->
+<h2 align="center">🚀 Featured Project: ZOVEN</h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Express.js-161b22?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+<h3>🛍️ ZOVEN – Full-Stack E-Commerce Website</h3>
+
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express.js-161b22?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
 
 <br/>
 
-<a href="https://zen-hr-kel7.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-zen--hr--kel7.vercel.app-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/></a>
-<a href="https://github.com/Jayashree102005/ZenHR"><img src="https://img.shields.io/badge/Source_Code-ZenHR-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+<img src="https://img.shields.io/badge/Google_Auth-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Authentication"/>
+<img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay"/>
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render"/>
 
 <br/><br/>
 
-A full stack **MERN** application that brings HR operations, team management and client tracking into one platform,<br/>with a **separate dashboard for each role**.
+A full-stack e-commerce platform where customers can **browse products, register, log in, add items to their cart, manage wishlists and place orders**,<br/>
+with a **separate admin dashboard** to manage products, customers and orders.
 
 </div>
 
 <br/>
 
 <details open>
-<summary><b>🔑 Role-based dashboards</b></summary>
-
-<br/>
-
-<div align="center">
-
-| 👑 Admin | 🧑‍💼 HR | 👩‍💻 Employee |
-|:---:|:---:|:---:|
-| Full control and a company-wide overview | HR operations and employee management | Personal attendance, leaves, payslips and tasks |
-
-</div>
-
-</details>
-
-<details>
-<summary><b>✨ Key features</b></summary>
+<summary><b>🛒 Customer features</b></summary>
 
 <br/>
 
@@ -105,18 +98,52 @@ A full stack **MERN** application that brings HR operations, team management and
 
 | | Feature | What it does |
 |:---:|:---|:---|
-| 👥 | **Employee management** | Add, edit, view and manage the directory |
-| 🧑‍💼 | **HR management** | Tools for HR workflows |
-| 🕒 | **Attendance** | Check-in/check-out with a live attendance rate |
-| 🌴 | **Leave management** | Apply for and track leave requests |
-| 💸 | **Payslips** | View and manage employee payslips |
-| ✅ | **Tasks and projects** | Assign and track work across the team |
-| 🤝 | **Client management** | CRM module |
-| 🔐 | **Authentication** | Role-based access control |
+| 🔐 | **Registration and login** | Email OTP verification and Google authentication |
+| 🔎 | **Product browsing** | Search, filter and browse by category |
+| 📦 | **Product details** | Detailed product pages and categories |
+| 🛒 | **Cart and wishlist** | Save items for later and manage the cart |
+| 💳 | **Checkout and payments** | Online payments through Razorpay |
+| 👤 | **Profile and orders** | Customer profile and full order history |
 
 </div>
 
 </details>
+
+<details open>
+<summary><b>🛠️ Admin features</b></summary>
+
+<br/>
+
+<div align="center">
+
+| | Feature | What it does |
+|:---:|:---|:---|
+| 🔑 | **Separate admin login** | Dedicated, protected admin dashboard |
+| 📊 | **Product and inventory** | Add, edit and manage products and stock |
+| 👥 | **Customer management** | View and manage registered customers |
+| 🧾 | **Orders and payments** | Track orders and payment status |
+| 📈 | **Sales overview** | Quick view of sales and order activity |
+
+</div>
+
+</details>
+
+<br/>
+
+<div align="center">
+
+<h3>🧑‍💼 ZenHR – HR + CRM Platform</h3>
+
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/Express.js-161b22?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node"/>
+
+<br/><br/>
+
+A full stack **MERN** application that brings HR operations, team management and client tracking into one platform,<br/>with a **separate dashboard for each role** (Admin, HR and Employee), covering employee management, attendance, leaves, payslips, tasks and a client CRM module.
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2e1065,50:6d28d9,100:a78bfa&height=3&section=header" width="100%" alt="divider"/>
 
@@ -127,7 +154,7 @@ A full stack **MERN** application that brings HR operations, team management and
 <table>
   <tr>
     <td align="center" width="140"><b>Frontend</b></td>
-    <td align="left"><img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=dark" alt="Frontend"/></td>
+    <td align="left"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,tailwind&theme=dark" alt="Frontend"/></td>
   </tr>
   <tr>
     <td align="center"><b>Backend</b></td>
@@ -135,7 +162,15 @@ A full stack **MERN** application that brings HR operations, team management and
   </tr>
   <tr>
     <td align="center"><b>Database</b></td>
-    <td align="left"><img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="Database"/></td>
+    <td align="left"><img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,supabase&theme=dark" alt="Database"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Services</b></td>
+    <td align="left"><img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" align="top"/> <img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay" align="top"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Deployment</b></td>
+    <td align="left"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Vercel"/> <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" align="top"/></td>
   </tr>
   <tr>
     <td align="center"><b>CMS</b></td>
@@ -155,14 +190,11 @@ A full stack **MERN** application that brings HR operations, team management and
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Jayashree102005&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&ring_color=8b5cf6&cache_seconds=86400" alt="GitHub stats"/></td>
-    <td align="center"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jayashree102005&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&cache_seconds=86400" alt="Top languages"/></td>
-  </tr>
-</table>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jayashree102005&hide_border=true&area=true&bg_color=0d1117&color=c4b5fd&line=8b5cf6&point=ddd6fe&area_color=8b5cf6&title_color=a78bfa" width="100%" alt="Activity graph"/>
+<img src="./profile-summary-card-output/dracula/0-profile-details.svg" width="49%" alt="Profile details"/>
+<img src="./profile-summary-card-output/dracula/3-stats.svg" width="49%" alt="GitHub stats"/>
+<img src="./profile-summary-card-output/dracula/2-most-commit-language.svg" width="49%" alt="Most commit language"/>
+<img src="./profile-summary-card-output/dracula/1-repos-per-language.svg" width="49%" alt="Repos per language"/>
+<img src="./profile-summary-card-output/dracula/4-productive-time.svg" width="49%" alt="Productive time"/>
 
 </div>
 
@@ -176,7 +208,6 @@ Like my work? Let's connect and grow together!
 
 <br/>
 
-<a href="https://github.com/Jayashree102005/ZenHR"><img src="https://img.shields.io/badge/Star-ZenHR_Repo-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Star ZenHR"/></a>
 <a href="https://github.com/Jayashree102005"><img src="https://img.shields.io/badge/Follow-Jayashree102005-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Follow"/></a>
 <a href="https://www.linkedin.com/in/jayashreekannan05/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect"/></a>
 
