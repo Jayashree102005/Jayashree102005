@@ -30,6 +30,28 @@ and I'm growing into a **MERN / Full Stack Developer**.
 
 <br/>
 
+I started on the **frontend**, building responsive interfaces with React, Tailwind CSS and Bootstrap.<br/>
+Since then I've moved into the **backend**: building REST APIs with Node.js and Express,<br/>
+working with MongoDB and PostgreSQL, and handling authentication, online payments and image storage.<br/>
+I've also built and customised websites with **WordPress and Elementor**.
+
+<br/>
+
+I enjoy taking a project **end to end**, from the UI design to the API, database and deployment,<br/>
+and I like building real-world business apps like HR systems and e-commerce stores.
+
+<br/>
+
+<table>
+  <tr>
+    <td align="center" width="33%">🎯<br/><b>Focus</b><br/>React, TypeScript, Node.js</td>
+    <td align="center" width="33%">💡<br/><b>Interested in</b><br/>Clean UI and scalable APIs</td>
+    <td align="center" width="33%">🚀<br/><b>Goal</b><br/>Become a strong Full Stack Developer</td>
+  </tr>
+</table>
+
+<br/>
+
 <table>
   <tr>
     <td align="center" width="33%">🌱<br/><b>Learning</b><br/>MERN Stack</td>
@@ -75,6 +97,7 @@ and I'm growing into a **MERN / Full Stack Developer**.
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
 <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
 <img src="https://img.shields.io/badge/Google_Auth-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Authentication"/>
+<img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay"/>
 <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render"/>
@@ -101,7 +124,7 @@ with a **separate admin dashboard** to manage products, customers and orders.
 | 🔎 | **Product browsing** | Search, filter and browse by category |
 | 📦 | **Product details** | Detailed product pages and categories |
 | 🛒 | **Cart and wishlist** | Save items for later and manage the cart |
-| 💳 | **Checkout and payments** |Make Online payments |
+| 💳 | **Checkout and payments** | Online payments through Razorpay |
 | 👤 | **Profile and orders** | Customer profile and full order history |
 
 </div>
@@ -140,9 +163,54 @@ with a **separate admin dashboard** to manage products, customers and orders.
 
 <br/><br/>
 
-A full stack **MERN** application that brings HR operations, team management and client tracking into one platform,<br/>with a **separate dashboard for each role** (Admin, HR and Employee), covering employee management, attendance, leaves, payslips, tasks and a client CRM module.
+A full stack **MERN** application that brings HR operations, team management and client tracking into one platform,<br/>with a **separate dashboard for each role**.
+
+<br/>
+
+Instead of using separate tools for attendance, leave requests, payslips, tasks and client records,<br/>
+ZenHR keeps everything in one place. Each user signs in and sees only what their role needs,<br/>
+protected by **role-based access control**.
 
 </div>
+
+<br/>
+
+<details open>
+<summary><b>🔑 Role-based dashboards</b></summary>
+
+<br/>
+
+<div align="center">
+
+| 👑 Admin | 🧑‍💼 HR | 👩‍💻 Employee |
+|:---:|:---:|:---:|
+| Full control and a company-wide overview | HR operations and employee management | Personal attendance, leaves, payslips and tasks |
+
+</div>
+
+</details>
+
+<details>
+<summary><b>✨ Key features</b></summary>
+
+<br/>
+
+<div align="center">
+
+| | Feature | What it does |
+|:---:|:---|:---|
+| 👥 | **Employee management** | Add, edit, view and manage the directory |
+| 🧑‍💼 | **HR management** | Tools for HR workflows |
+| 🕒 | **Attendance** | Check-in/check-out with a live attendance rate |
+| 🌴 | **Leave management** | Apply for and track leave requests |
+| 💸 | **Payslips** | View and manage employee payslips |
+| ✅ | **Tasks and projects** | Assign and track work across the team |
+| 🤝 | **Client management** | CRM module |
+| 🔐 | **Authentication** | Role-based access control |
+
+</div>
+
+</details>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2e1065,50:6d28d9,100:a78bfa&height=3&section=header" width="100%" alt="divider"/>
 
