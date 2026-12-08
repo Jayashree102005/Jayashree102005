@@ -97,7 +97,6 @@ and I like building real-world business apps like HR systems and e-commerce stor
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
 <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
 <img src="https://img.shields.io/badge/Google_Auth-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Authentication"/>
-<img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay"/>
 <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render"/>
@@ -124,7 +123,7 @@ with a **separate admin dashboard** to manage products, customers and orders.
 | 🔎 | **Product browsing** | Search, filter and browse by category |
 | 📦 | **Product details** | Detailed product pages and categories |
 | 🛒 | **Cart and wishlist** | Save items for later and manage the cart |
-| 💳 | **Checkout and payments** | Online payments through Razorpay |
+| 💳 | **Checkout and payments** | Online payments |
 | 👤 | **Profile and orders** | Customer profile and full order history |
 
 </div>
