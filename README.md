@@ -252,15 +252,21 @@ protected by **role-based access control**.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2e1065,50:6d28d9,100:a78bfa&height=3&section=header" width="100%" alt="divider"/>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">⚡ Currently</h2>
 
 <div align="center">
 
-<img src="./profile-summary-card-output/dracula/0-profile-details.svg" width="49%" alt="Profile details"/>
-<img src="./profile-summary-card-output/dracula/3-stats.svg" width="49%" alt="GitHub stats"/>
-<img src="./profile-summary-card-output/dracula/2-most-commit-language.svg" width="49%" alt="Most commit language"/>
-<img src="./profile-summary-card-output/dracula/1-repos-per-language.svg" width="49%" alt="Repos per language"/>
-<img src="./profile-summary-card-output/dracula/4-productive-time.svg" width="49%" alt="Productive time"/>
+<table>
+  <tr>
+    <td align="center" width="33%">💻<br/><b>Working on</b><br/>Full-stack projects with React and Node.js</td>
+    <td align="center" width="33%">📚<br/><b>Learning</b><br/>TypeScript, PostgreSQL and MERN</td>
+    <td align="center" width="33%">📫<br/><b>Reach me</b><br/>LinkedIn or Email</td>
+  </tr>
+</table>
+
+<br/>
+
+<a href="https://github.com/Jayashree102005?tab=followers"><img src="https://img.shields.io/github/followers/Jayashree102005?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=161b22&color=7c3aed" alt="GitHub followers"/></a>
 
 </div>
 
