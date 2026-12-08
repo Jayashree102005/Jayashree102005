@@ -19,7 +19,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2e1065,6d28d9,a78bfa&height=2&section=header" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2e1065,50:6d28d9,100:a78bfa&height=3&section=header" width="100%" alt="divider"/>
 
 <h2 align="center">👩‍💻 About Me</h2>
 
@@ -40,7 +40,7 @@ and I'm growing into a **MERN / Full Stack Developer**.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2e1065,6d28d9,a78bfa&height=2&section=header" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2e1065,50:6d28d9,100:a78bfa&height=3&section=header" width="100%" alt="divider"/>
 
 <h2 align="center">💼 Experience</h2>
 
@@ -55,7 +55,7 @@ and I'm growing into a **MERN / Full Stack Developer**.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2e1065,6d28d9,a78bfa&height=2&section=header" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2e1065,50:6d28d9,100:a78bfa&height=3&section=header" width="100%" alt="divider"/>
 
 <h2 align="center">🚀 Featured Project: ZenHR</h2>
 
@@ -118,7 +118,7 @@ A full stack **MERN** application that brings HR operations, team management and
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2e1065,6d28d9,a78bfa&height=2&section=header" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2e1065,50:6d28d9,100:a78bfa&height=3&section=header" width="100%" alt="divider"/>
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
@@ -149,7 +149,7 @@ A full stack **MERN** application that brings HR operations, team management and
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2e1065,6d28d9,a78bfa&height=2&section=header" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2e1065,50:6d28d9,100:a78bfa&height=3&section=header" width="100%" alt="divider"/>
 
 <h2 align="center">📊 GitHub Stats</h2>
 
@@ -157,8 +157,8 @@ A full stack **MERN** application that brings HR operations, team management and
 
 <table>
   <tr>
-    <td align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Jayashree102005&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&ring_color=8b5cf6" alt="GitHub stats"/></td>
-    <td align="center"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jayashree102005&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&ring_color=8b5cf6" alt="Top languages"/></td>
+    <td align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Jayashree102005&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&ring_color=8b5cf6&cache_seconds=86400" alt="GitHub stats"/></td>
+    <td align="center"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jayashree102005&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&cache_seconds=86400" alt="Top languages"/></td>
   </tr>
 </table>
 
@@ -176,9 +176,9 @@ Like my work? Let's connect and grow together!
 
 <br/>
 
-<a href="https://github.com/Jayashree102005/ZenHR"><img src="https://img.shields.io/badge/⭐_Star-ZenHR_Repo-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Star ZenHR"/></a>
-<a href="https://github.com/Jayashree102005"><img src="https://img.shields.io/badge/👤_Follow-Jayashree102005-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Follow"/></a>
-<a href="https://www.linkedin.com/in/jayashreekannan05/"><img src="https://img.shields.io/badge/🤝_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect"/></a>
+<a href="https://github.com/Jayashree102005/ZenHR"><img src="https://img.shields.io/badge/Star-ZenHR_Repo-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Star ZenHR"/></a>
+<a href="https://github.com/Jayashree102005"><img src="https://img.shields.io/badge/Follow-Jayashree102005-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Follow"/></a>
+<a href="https://www.linkedin.com/in/jayashreekannan05/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a78bfa,50:7c3aed,100:2e1065&height=140&section=footer&reversal=true" width="100%" alt="Footer"/>
 
