@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e1065,50:6d28d9,100:a78bfa&height=240&section=header&text=Jayashree%20Kannan&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20%7C%20MERN%20Stack%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=18&descColor=ede9fe" width="100%" alt="Header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7C3AED&center=true&vCenter=true&width=650&height=40&lines=Building+responsive+web+apps+with+React;Learning+and+shipping+with+the+MERN+stack;Turning+designs+into+clean+interfaces" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7C3AED&center=true&vCenter=true&width=650&height=40&lines=Building+responsive+web+apps+with+React;Working+and+shipping+with+the+MERN+stack;Turning+designs+into+clean+interfaces" alt="Typing animation" />
 </a>
 
 <br/>
@@ -25,12 +25,12 @@
 
 <div align="center">
 
-I'm a **Software Developer** who turns designs into clean, user-friendly interfaces,<br/>
+I'm a **Web Developer** who turns designs into clean, user-friendly interfaces,<br/>
 and I'm growing into a **MERN / Full Stack Developer**.
 
 <br/>
 
-I started on the **frontend**, building responsive interfaces with React, Tailwind CSS and Bootstrap.<br/>
+I started on the **frontend**, building responsive websites with HTML, CSS, JavaScript, React, Tailwind CSS and Bootstrap.<br/>
 Since then I've moved into the **backend**: building REST APIs with Node.js and Express,<br/>
 working with MongoDB and PostgreSQL, and handling authentication, online payments and image storage.<br/>
 I've also built and customised websites with **WordPress and Elementor**.
@@ -54,7 +54,7 @@ and I like building real-world business apps like HR systems and e-commerce stor
 
 <table>
   <tr>
-    <td align="center" width="33%">🌱<br/><b>Learning</b><br/>MERN Stack</td>
+    <td align="center" width="33%">💼<br/><b>Working with</b><br/>MERN Stack</td>
     <td align="center" width="33%">🔨<br/><b>Recently built</b><br/>ZOVEN (E-Commerce)</td>
     <td align="center" width="33%">🤝<br/><b>Open to</b><br/>Opportunities and collabs</td>
   </tr>
@@ -70,8 +70,9 @@ and I like building real-world business apps like HR systems and e-commerce stor
 
 <table>
   <tr>
-    <td align="center" width="50%">🏢<br/><b>Growwpark Technologies Pvt Ltd</b><br/>Hosur<br/><sub>Junior Frontend Developer · 7 months</sub></td>
-    <td align="center" width="50%">🎓<br/><b>Abzeno</b><br/><sub>Full Stack Developer Intern</sub></td>
+    <td align="center" width="33%">🎓<br/><b>Web Developer Intern</b><br/><sub>Learned and built with the MERN Stack</sub><br/><sub>MongoDB, Express, React, Node.js</sub></td>
+    <td align="center" width="33%">🏢<br/><b>Growwpark Technologies Pvt Ltd</b><br/>Hosur<br/><sub>Junior Frontend Developer · 7 months</sub><br/><sub>HTML, CSS, JavaScript</sub></td>
+    <td align="center" width="33%">💼<br/><b>Helios Business Solutions</b><br/>Chennai<br/><sub>Web Developer · Present</sub><br/><sub>HTML, CSS, JavaScript, MERN Stack</sub></td>
   </tr>
 </table>
 
@@ -258,8 +259,8 @@ protected by **role-based access control**.
 
 <table>
   <tr>
-    <td align="center" width="33%">💻<br/><b>Working on</b><br/>Full-stack projects with React and Node.js</td>
-    <td align="center" width="33%">📚<br/><b>Learning</b><br/>TypeScript, PostgreSQL and MERN</td>
+    <td align="center" width="33%">💻<br/><b>Working on</b><br/>Web apps at Helios Business Solutions with the MERN stack</td>
+    <td align="center" width="33%">📚<br/><b>Learning</b><br/>TypeScript and PostgreSQL</td>
     <td align="center" width="33%">📫<br/><b>Reach me</b><br/>LinkedIn or Email</td>
   </tr>
 </table>
