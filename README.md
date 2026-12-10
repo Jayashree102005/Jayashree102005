@@ -10,7 +10,7 @@
 
 <a href="https://www.linkedin.com/in/jayashreekannan05/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:jayashreelife123@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=ea4335" alt="Email"/></a>
-<img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-161b22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+<a href="https://jayashree-portfolio-eight.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Now-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <img src="https://komarev.com/ghpvc/?username=Jayashree102005&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile views"/>
 
 <br/><br/>
