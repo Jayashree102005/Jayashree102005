@@ -70,9 +70,10 @@ and I like building real-world business apps like HR systems and e-commerce stor
 
 <table>
   <tr>
-    <td align="center" width="33%">🎓<br/><b>Web Developer Intern</b><br/><sub>Learned and built with the MERN Stack</sub><br/><sub>MongoDB, Express, React, Node.js</sub></td>
-    <td align="center" width="33%">🏢<br/><b>Growwpark Technologies Pvt Ltd</b><br/>Hosur<br/><sub>Junior Frontend Developer · 7 months</sub><br/><sub>HTML, CSS, JavaScript</sub></td>
-    <td align="center" width="33%">💼<br/><b>Helios Business Solutions</b><br/>Chennai<br/><sub>Web Developer · Present</sub><br/><sub>HTML, CSS, JavaScript, MERN Stack</sub></td>
+    <td align="center" width="33%">🎓<br/><b>Web Developer Intern - Aug 2025 – Nov 2025 </b><br/><sub>Learned and built with the MERN Stack</sub><br/><sub>MongoDB, Express, React, Node.js</sub></td>
+    <td align="center" width="33%">🏢<br/><b>Growwpark Technologies Pvt Ltd</b><br/>Hosur<br/><sub>Junior Frontend Developer · Nov 2025 – Jul 2026
+</sub><br/><sub>HTML, CSS, JavaScript</sub></td>
+    <td align="center" width="33%">💼<br/><b>Helios Business Solutions</b><br/>Chennai<br/><sub>Web Developer · Sep 2026 - Dec 2026</sub><br/><sub>HTML, CSS, JavaScript, MERN Stack</sub></td>
   </tr>
 </table>
 
